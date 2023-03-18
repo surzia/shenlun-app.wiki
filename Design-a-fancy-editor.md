@@ -1,0 +1,1 @@
+In this wiki, a fancy block content editor will be implemented.
