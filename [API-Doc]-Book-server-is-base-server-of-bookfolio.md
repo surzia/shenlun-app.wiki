@@ -11,5 +11,17 @@ The API documentation records all APIs supported by the book server, and gives e
 
 * URL: `/books`
 * Method: `GET`
+* Parameters: -
 
 **Response**
+```json
+[
+  {
+    id: "a",
+  },
+  {
+    id: "b",
+  },
+  ...
+]
+```
