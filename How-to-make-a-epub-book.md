@@ -45,3 +45,8 @@ EPUB files may contain additional files and folders, such as images, fonts, styl
 
 # Apporach
 
+The user interface will be:
+
+- Initialize a epub book, make files and folders from template
+- Fullfill book content, create related xhtlm files
+- Publish editon, zip to epub
